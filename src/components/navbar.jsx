@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { Menu, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { ThemeToggle } from '@/components/theme-toggle'
 import { cn } from '@/lib/utils'
 
 import logo from '@/assets/Logo white-01.png'
@@ -50,6 +51,8 @@ export function Navbar() {
 
         {/* CTA + Menu */}
         <div className="flex items-center gap-3">
+          <ThemeToggle />
+
           <Button variant="outline" className="hidden md:inline-flex">
             Get in touch
           </Button>
@@ -84,10 +87,12 @@ export function Navbar() {
             </Link>
           ))}
 
+          <ThemeToggle />
+
           <Link
             href="/contact"
             onClick={() => setOpen(false)}
-            className="block rounded-full bg-white px-5 py-3 text-sm font-semibold text-surface transition hover:bg-slate-100"
+            className="block rounded-full bg-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-accent/90"
           >
             Let's talk
           </Link>

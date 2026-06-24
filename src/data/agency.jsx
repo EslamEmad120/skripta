@@ -83,12 +83,37 @@ export const projectList = [
     description:
       'A premium UI/UX design exploration for a modern education brand, focusing on visual hierarchy, clarity, and immersive presentation.',
     images: [
-      'https://res.cloudinary.com/dillnn4li/image/upload/v1782079934/post1_o0cej7.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782343142/Post8_1_sqtngs.png',
       'https://res.cloudinary.com/dillnn4li/image/upload/v1782080230/post2_ckxkdg.png',
       'https://res.cloudinary.com/dillnn4li/image/upload/v1782080241/post6_cz2ga6.png',
       'https://res.cloudinary.com/dillnn4li/image/upload/v1782080250/post4_zlqvjs.png',
       'https://res.cloudinary.com/dillnn4li/image/upload/v1782080252/post5_tsotuf.png',
-      'https://res.cloudinary.com/dillnn4li/image/upload/v1782080254/post3_hteox1.png'
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782080254/post3_hteox1.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782343148/Post8_ygeybu.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782343151/Post3_1_dtak1s.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782343150/post10_ssgkje.png',
+    ]
+  },
+  {
+    title: 'U care',
+    slug: 'u-care',
+    category: 'Design Showcase',
+    description:
+      'A premium UI/UX design exploration for a modern education brand, focusing on visual hierarchy, clarity, and immersive presentation.',
+    images: [
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342302/1_1_jt5blm.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342304/6_2_l7ukwb.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342305/4_1_sh4qxt.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342305/2_2_jmktox.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342305/1_2_tzkj7e.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342306/6_1_lnstyb.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342330/12_gqe9fw.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342331/18_bj0r2w.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342333/17_qw7iuo.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342333/16_segkeg.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342333/14_zjuuyo.png',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782342341/11_guazrx.png',
+
     ]
   }
 ]

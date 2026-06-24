@@ -1,10 +1,29 @@
 @import "tailwindcss";
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  background-color: #09090b;
-  color: #f8fafc;
+  --color-surface: #136A73;
+  --color-surface-soft: rgba(255,255,255,0.08);
+  --color-card: rgba(255,255,255,0.08);
+  --color-foreground: #f8fafc;
+  --color-muted: rgba(248,250,252,0.86);
+  --color-muted-strong: rgba(248,250,252,0.72);
+  --color-border: rgba(255,255,255,0.14);
+  --color-accent: #4A0D67;
+  --color-accent-soft: rgba(74,13,103,0.18);
+}
+
+.dark {
+  color-scheme: dark;
+  --color-surface: #09090b;
+  --color-surface-soft: #18181f;
+  --color-card: rgba(255,255,255,0.06);
+  --color-foreground: #f8fafc;
+  --color-muted: rgba(248,250,252,0.72);
+  --color-muted-strong: rgba(248,250,252,0.56);
+  --color-border: rgba(255,255,255,0.1);
+  --color-accent-soft: rgba(74,13,103,0.22);
 }
 
 * {
@@ -17,8 +36,9 @@ html {
 
 body {
   min-height: 100vh;
-  background-color: #09090b;
-  color: #f8fafc;
+  background-color: var(--color-surface);
+  color: var(--color-foreground);
+  transition: background-color 0.35s ease, color 0.35s ease;
 }
 
 img {
@@ -33,7 +53,7 @@ textarea {
 }
 
 ::selection {
-  background: rgba(124, 58, 237, 0.35);
+  background: rgba(74,13,103,0.25);
   color: #f8fafc;
 }
 
@@ -41,4 +61,75 @@ textarea {
   .rounded-4xl {
     border-radius: 2.5rem;
   }
+
+  .bg-surface {
+    background-color: var(--color-surface) !important;
+  }
+
+  .bg-surfaceSoft {
+    background-color: var(--color-surface-soft) !important;
+  }
+
+  .bg-card {
+    background-color: var(--color-card) !important;
+  }
+
+  .text-foreground {
+    color: var(--color-foreground) !important;
+  }
+
+  .text-muted {
+    color: var(--color-muted) !important;
+  }
+
+  .text-mutedStrong {
+    color: var(--color-muted-strong) !important;
+  }
+
+  .border-theme {
+    border-color: var(--color-border) !important;
+  }
+
+  .bg-accent {
+    background-color: var(--color-accent) !important;
+  }
+
+  .text-accent {
+    color: var(--color-accent) !important;
+  }
+
+  .bg-white\/5 {
+    background-color: var(--color-card) !important;
+  }
+
+  .bg-white\/10 {
+    background-color: rgba(255,255,255,0.08) !important;
+  }
+
+  .border-white\/10 {
+    border-color: var(--color-border) !important;
+  }
+
+  .border-white\/20 {
+    border-color: rgba(255,255,255,0.16) !important;
+  }
+
+  .text-slate-300 {
+    color: var(--color-muted) !important;
+  }
+
+  .text-slate-400,
+  .text-slate-500 {
+    color: var(--color-muted-strong) !important;
+  }
+
+  .text-white {
+    color: var(--color-foreground) !important;
+  }
+}
+
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, fill 0.35s ease, stroke 0.35s ease !important;
 }

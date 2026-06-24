@@ -1,7 +1,11 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getProjectBySlug } from '@/data/agency'
-import { ProjectGallery } from '@/components/project-gallery'
+import dynamic from 'next/dynamic'
+
+const ProjectGallery = dynamic(
+  () => import('@/components/project-gallery').then((mod) => mod.ProjectGallery)
+)
 
 export default function ProjectDetailPage({ params }) {
   const project = getProjectBySlug(params.slug)

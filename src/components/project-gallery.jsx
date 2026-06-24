@@ -12,7 +12,7 @@ export function ProjectGallery({ images }) {
 
   return (
     <div className="space-y-8">
-      <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-slate-900 shadow-soft">
+      <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-surfaceSoft shadow-soft">
         <motion.div
           key={activeIndex}
           initial={{ opacity: 0, scale: 0.98 }}
@@ -22,6 +22,7 @@ export function ProjectGallery({ images }) {
           <img
             src={images[activeIndex]}
             alt={`Project image ${activeIndex + 1}`}
+            loading="lazy"
             className="h-auto w-full max-h-[780px] object-cover"
           />
         </motion.div>
@@ -42,6 +43,7 @@ export function ProjectGallery({ images }) {
             <motion.img
               src={image}
               alt={`Thumbnail ${index + 1}`}
+              loading="lazy"
               whileHover={{ scale: 1.02 }}
               transition={{ duration: 0.3, ease: 'easeOut' }}
               className="h-56 w-full object-cover"

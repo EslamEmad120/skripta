@@ -4,9 +4,15 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        surface: '#111014',
-        surfaceSoft: '#18181f',
-        accent: '#f8fafc',
+        surface: 'var(--color-surface)',
+        surfaceSoft: 'var(--color-surface-soft)',
+        card: 'var(--color-card)',
+        accent: 'var(--color-accent)',
+        accentSoft: 'var(--color-accent-soft)',
+        foreground: 'var(--color-foreground)',
+        muted: 'var(--color-muted)',
+        mutedStrong: 'var(--color-muted-strong)',
+        border: 'var(--color-border)',
         glow: '#7c3aed'
       },
       boxShadow: {

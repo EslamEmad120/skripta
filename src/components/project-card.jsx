@@ -15,10 +15,11 @@ export function ProjectCard({ project }) {
         transition={{ duration: 0.55, ease: 'easeOut' }}
         className="group overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 shadow-soft backdrop-blur-xl transition-transform duration-500 hover:-translate-y-2 hover:shadow-glow"
       >
-        <div className="relative h-[340px] w-full overflow-hidden bg-slate-900">
+        <div className="relative h-[340px] w-full overflow-hidden bg-surfaceSoft">
           <img
             src={previewImage}
             alt={project.title}
+            loading="lazy"
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
           />
 

@@ -114,6 +114,19 @@ textarea {
     border-color: rgba(255,255,255,0.16) !important;
   }
 
+  .animate-blink {
+    animation: blink 1.2s step-end infinite;
+  }
+
+  @keyframes blink {
+    0%, 49% {
+      opacity: 1;
+    }
+    50%, 100% {
+      opacity: 0;
+    }
+  }
+
   .text-slate-300 {
     color: var(--color-muted) !important;
   }

@@ -115,6 +115,31 @@ export const projectList = [
       'https://res.cloudinary.com/dillnn4li/image/upload/v1782342341/11_guazrx.png',
 
     ]
+  },
+  {
+    title: 'Damas',
+    slug: 'damas',
+    category: 'Design Showcase',
+    description:
+      'A premium UI/UX design exploration for a modern education brand, focusing on visual hierarchy, clarity, and immersive presentation.',
+    images: [
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782675952/WhatsApp_Image_2026-06-28_at_10.02.19_PM_ggz4xk.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676197/WhatsApp_Image_2026-06-28_at_10.02.21_PM_1_czphou.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676200/WhatsApp_Image_2026-06-28_at_10.02.25_PM_a2kine.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676201/WhatsApp_Image_2026-06-28_at_10.02.21_PM_uz61f3.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676202/WhatsApp_Image_2026-06-28_at_10.02.22_PM_kqh94o.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676202/WhatsApp_Image_2026-06-28_at_10.02.26_PM_1_is5egj.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676204/WhatsApp_Image_2026-06-28_at_10.02.24_PM_r7ixka.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676204/WhatsApp_Image_2026-06-28_at_10.02.27_PM_vd1lls.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676205/WhatsApp_Image_2026-06-28_at_10.02.23_PM_xjuiyb.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676205/WhatsApp_Image_2026-06-28_at_10.02.26_PM_n9y0i8.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782676205/WhatsApp_Image_2026-06-28_at_10.02.23_PM_1_o7gcoe.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782677099/WhatsApp_Image_2026-06-28_at_10.02.18_PM_gpbypg.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782677100/WhatsApp_Image_2026-06-28_at_10.02.19_PM_2_r882t8.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782677100/WhatsApp_Image_2026-06-28_at_10.02.19_PM_1_simtln.jpg',
+      'https://res.cloudinary.com/dillnn4li/image/upload/v1782677101/WhatsApp_Image_2026-06-28_at_10.02.20_PM_1_x3z9hc.jpg',
+
+    ]
   }
 ]
 

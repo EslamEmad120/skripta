@@ -1,9 +1,11 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { MessageCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Reveal } from '@/components/animated-reveal'
 import { TypewriterText } from '@/components/typewriter'
+import { getWhatsAppUrl } from '@/data/agency'
 
 export function HomeHero() {
   return (
@@ -40,6 +42,17 @@ export function HomeHero() {
               <Button variant="ghost" className="text-white hover:bg-white/10">
                 Explore services
               </Button>
+            </Reveal>
+            <Reveal delay={0.4}>
+              <a
+                href={getWhatsAppUrl('Hello Skripta, I would like to learn more about your services.')}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-[#25D366]/40 bg-[#25D366]/15 px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#25D366]/25"
+              >
+                <MessageCircle size={18} aria-hidden="true" />
+                Chat with us on WhatsApp
+              </a>
             </Reveal>
           </div>
         </div>

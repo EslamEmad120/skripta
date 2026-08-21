@@ -1,3 +1,4 @@
+WhatsApp contact links use the business number `+201515099945` and strip formatting before creating the international `wa.me` URL.
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

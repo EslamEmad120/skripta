@@ -7,6 +7,14 @@ export const navItems = [
   { href: '/contact', label: 'Contact' }
 ]
 
+export const whatsappNumber = '+201515099945'
+
+export function getWhatsAppUrl(message = '') {
+  const number = whatsappNumber.replace(/\D/g, '')
+  const recipient = number ? `/${number}` : ''
+  return `https://wa.me${recipient}?text=${encodeURIComponent(message)}`
+}
+
 export const clients = [
   { name: 'Nova Labs', href: '#' },
   { name: 'Horizon', href: '#' },

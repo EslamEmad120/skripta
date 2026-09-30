@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
+import { usePathname } from 'next/navigation'
 import { Menu, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { ThemeToggle } from '@/components/theme-toggle'
@@ -21,9 +22,16 @@ const navItems = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false)
+  const pathname = usePathname()
+  const isHome = pathname === '/'
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-surface/80 backdrop-blur-xl">
+    <header className={cn(
+      'z-50 border-b border-white/10',
+      isHome
+        ? 'absolute inset-x-0 top-0 bg-black/10 backdrop-blur-sm'
+        : 'sticky top-0 bg-surface/80 backdrop-blur-xl'
+    )}>
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 sm:px-10 lg:px-16">
 
         {/* LOGO بدل النص */}
